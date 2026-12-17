@@ -1,0 +1,233 @@
+1. Someone says they sent me money by mistake and asks me to send it back. What do I do?
+
+Do not send money immediately. First, check your bank account to see whether you actually received the money. Never trust screenshots or messages as proof. Contact your bank through its official customer-care number and ask for help. Never return money to an unknown account without verification.
+
+2. I got a "collect request" on PhonePe/GPay to receive money. Should I accept?
+
+No. A UPI collect request is generally a request for you to pay money, not receive it. Do not approve it unless you know and trust the person and intend to make that payment.
+
+3. When do I enter my UPI PIN?
+
+Enter your UPI PIN only when you are making a payment or approving a transaction that you understand. You do not need a UPI PIN to receive money.
+
+4. Someone asked for my UPI PIN to "check my account". Is this okay?
+
+No. Never share your UPI PIN with anyone. Banks and payment apps never ask you to reveal your PIN. Anyone asking for it may be trying to steal your money.
+
+5. How do I send money to my grandson using UPI?
+1. Open your UPI app, such as PhonePe or Google Pay.
+2. Select the option to send money.
+3. Choose his mobile number, UPI ID or scan his QR code.
+4. Check his name and enter the amount.
+5. Verify the details carefully.
+6. Enter your UPI PIN to complete the payment.
+7. Check the transaction confirmation.
+6. I sent money to the wrong person. What now?
+
+Contact your bank and UPI app's customer support immediately. Raise a complaint with the transaction ID. You can also contact the National Cyber Crime Helpline at 1930 if fraud is involved. Do not share your PIN or OTP with anyone.
+
+7. A shopkeeper's QR code looks stuck over another one. Safe?
+
+It may be a QR-code replacement scam. Do not scan it if it looks suspicious or has a sticker covering another code. Ask the shopkeeper to confirm the correct QR code and verify the receiver's name before paying.
+
+8. My phone was stolen with UPI apps on it. What do I do?
+1. Contact your mobile network provider and block your SIM.
+2. Contact your bank and request that UPI services be blocked temporarily.
+3. Contact your payment apps through their official support channels.
+4. Secure your email and other important accounts.
+5. File a police complaint.
+6. Report any unauthorised transactions immediately.
+9. Someone sent me a link to "claim cashback". Should I click?
+
+No. It could be a fake link designed to steal your banking information. Do not click unknown links or enter your PIN, OTP or personal details. Check cashback offers only through the official payment app.
+
+10. Is it safe to use UPI on public Wi-Fi?
+
+It is better to avoid financial transactions on public Wi-Fi. Use your mobile network or a trusted private connection. Never use unknown networks for banking activities.
+
+11. Someone called saying they're from my bank and need my OTP.
+
+Do not share your OTP. Banks never ask customers to reveal their OTP, PIN or password over a phone call. Disconnect the call and contact your bank using its official number.
+
+12. A caller says my KYC will expire today unless I click a link.
+
+Do not click the link. It may be a phishing scam. Contact your bank directly using its official app, website or branch to check your KYC status.
+
+13. A person says I'm under "digital arrest" on video call.
+
+This is a scam. There is no legal process called digital arrest in India. Do not transfer money, share personal details or follow threats from the caller. End the call, inform your family and report the incident to the police or cybercrime authorities.
+
+14. I got a message that I won a lottery.
+
+Be careful. Fake lottery messages are commonly used to steal money and personal information. Do not pay registration fees, taxes or processing charges to claim a prize. Verify the offer through an official source.
+
+15. A caller says my son is in trouble and needs money now.
+
+Stay calm. Do not transfer money immediately. Call your son directly using his saved number or contact another trusted family member to verify the situation. Scammers often create panic to trick people into sending money.
+
+16. I searched for my bank's customer care on Google and called. Safe?
+
+Not always. Fake customer-care numbers can appear in search results or advertisements. Use the phone number printed on your bank card, official bank website or official banking app.
+
+17. Someone wants me to install AnyDesk or a screen-sharing app.
+
+Do not install it at the request of an unknown caller. Screen-sharing apps can expose your private information and allow scammers to misuse your phone. Never share your screen while using banking or payment apps with strangers.
+
+18. I already shared my OTP with a scammer. What do I do?
+
+Act immediately:
+1. Contact your bank and block or secure your account.
+2. Change your banking and relevant account passwords.
+3. Block UPI services if necessary.
+4. Report the incident by calling 1930.
+5. File a complaint at https://cybercrime.gov.in.
+6. Inform your family and keep transaction details as evidence.
+19. I got a job offer on WhatsApp asking me to pay a registration fee.
+
+Be careful. It may be a fake job offer. Genuine employers generally do not demand money for offering a job. Verify the company through its official website and do not pay unknown registration or training fees.
+
+20. How can I tell if a call is a scam?
+
+Look for these warning signs:
+- The caller asks for your OTP, PIN or password.
+- They threaten to block your bank account.
+- They demand immediate payment.
+- They offer prizes or unexpected rewards.
+- They ask you to install unknown apps.
+- They pretend to be bank or government officials.
+If you notice these signs, disconnect and verify independently.
+Section 2: Online Doctor Appointments and Healthcare
+21. How do I book a doctor appointment online?
+1. Open a trusted hospital or healthcare website or app.
+2. Select the hospital or medical centre.
+3. Choose the required doctor or department.
+4. Select an available date and time.
+5. Enter your basic details.
+6. Confirm the appointment.
+7. Save the confirmation message or appointment number.
+22. Can I book by phone instead?
+
+Yes. You can call the hospital's official appointment number and ask for an appointment. Provide your name, contact number and preferred date and time. Note down the appointment details.
+
+23. What should I carry for my first appointment?
+
+Carry the following items:
+- Previous medical reports, if available.
+- Prescriptions and medicine details.
+- ID proof, if required by the hospital.
+- Appointment confirmation or booking number.
+- Insurance card, if applicable.
+- A list of questions you want to ask the doctor.
+24. How do I see a doctor without going to the hospital?
+
+You can book an online consultation through a trusted healthcare app or hospital website.
+1. Choose online consultation.
+2. Select a doctor.
+3. Book a suitable time.
+4. Make payment through the official platform, if required.
+5. Join the consultation using the provided video-call link.
+25. A website asks for full payment before booking. Safe?
+
+Not always. First verify that the website belongs to a genuine hospital or trusted healthcare provider. Check its contact details, payment terms and cancellation policy. Avoid making payments through unknown links or personal accounts.
+
+26. I have chest pain. Should I book online?
+
+No. New, severe or unexplained chest pain needs urgent medical attention. Do not wait for an online appointment. Call India's emergency number 112 or go to the nearest emergency department. Follow the emergency operator's instructions.
+
+27. How do I cancel or change an appointment?
+1. Open the hospital or healthcare app.
+2. Go to My Appointments or Booking History.
+3. Select your appointment.
+4. Choose Cancel or Reschedule.
+5. Follow the instructions.
+6. Check for a confirmation message and refund details, if applicable.
+You can also call the hospital's official number.
+
+28. Someone called asking for advance payment to "confirm" my appointment.
+
+Do not pay immediately. Contact the hospital directly using its official phone number and verify the appointment and payment details. Never transfer money to an unknown personal account.
+
+29. How do I find reports after a test?
+1. Open the hospital or diagnostic centre's official app or website.
+2. Log in using your registered mobile number or patient ID.
+3. Go to Reports or Test Results.
+4. Select the required test.
+5. Download the report if available.
+You can also contact the diagnostic centre or visit it to collect your report.
+
+30. Can the model tell me which medicine to take?
+
+A model can provide general information about medicines, their common uses and possible side effects. However, it cannot replace a qualified doctor or pharmacist. Do not start, stop or change medicines based only on an AI recommendation. Consult a healthcare professional for proper medical advice.
+Section 3: WhatsApp Safety and Usage
+31. How do I make a video call on WhatsApp?
+1. Open WhatsApp.
+2. Open the chat of the person you want to call.
+3. Tap the video camera icon at the top.
+4. Wait for the person to answer.
+5. Tap the red button to end the call.
+32. WhatsApp asked for a 6-digit code I didn't request.
+
+Do not share the code with anyone. Someone may be trying to register your WhatsApp account on another device. Open WhatsApp and follow its official account-security instructions. Enable two-step verification for additional protection.
+
+33. How do I stop strangers adding me to groups?
+1. Open WhatsApp.
+2. Go to Settings.
+3. Select Privacy.
+4. Tap Groups.
+5. Choose My Contacts or My Contacts Except...
+6. Save your preference.
+This helps prevent unknown people from adding you directly to groups.
+
+34. I got a message from an unknown number asking for money.
+
+Do not send money immediately. Contact the person through a known phone number to verify their identity. Never share your OTP, PIN or banking information. Block and report suspicious numbers.
+
+35. A message says "forward to 10 people or bad luck".
+
+Do not believe or forward such messages. They are usually chain messages created to spread fear. There is no evidence that forwarding or ignoring such messages causes good or bad luck.
+
+36. How do I send a photo to my family?
+1. Open WhatsApp.
+2. Select your family member's chat.
+3. Tap the attachment or plus icon.
+4. Choose Gallery or Photos.
+5. Select the photo.
+6. Tap Send.
+37. How do I know if a forwarded news message is true?
+- Check who originally published the news.
+- Read the complete article, not just the headline.
+- Check the date of the message.
+- Compare it with trusted news sources.
+- Look for official government announcements.
+- Use fact-checking websites to verify suspicious claims.
+Do not forward information until you have verified it.
+
+38. How do I block someone who keeps messaging me?
+1. Open WhatsApp.
+2. Open the person's chat.
+3. Tap their name or number.
+4. Scroll down.
+5. Select Block.
+6. Confirm your choice.
+You can also report the person if the messages are suspicious or abusive.
+
+39. How can I make my WhatsApp safer?
+
+Follow these safety tips:
+- Enable two-step verification.
+- Never share your six-digit verification code.
+- Set profile photo visibility to My Contacts.
+- Restrict who can add you to groups.
+- Block unknown or suspicious contacts.
+- Avoid clicking suspicious links.
+- Keep WhatsApp updated.
+- Check Linked Devices regularly and log out of devices you do not recognise.
+40. I accidentally deleted a chat. Can I get it back?
+
+You may be able to restore it if you have a backup from before the chat was deleted.
+1. Open WhatsApp Settings.
+2. Select Chats.
+3. Tap Chat Backup.
+4. Check the date of your last backup.
+5. If a suitable backup exists, follow WhatsApp's official restore instructions.
+Be careful: restoring an older backup may cause you to lose newer messages that are not included in that backup. Do not uninstall WhatsApp before checking your backup details.
